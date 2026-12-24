@@ -1,5 +1,6 @@
 [build]
-  command = "npx prisma generate && npm run build"
+  command = "mkdir -p public && npx prisma generate && npm run build"
+  publish = "public"
 
 [build.environment]
   NODE_VERSION = "24"
